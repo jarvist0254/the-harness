@@ -82,3 +82,7 @@ The highest-value work here that needs no new hardware is itemized in `docs/10_J
 - Final CAD/STL: pending measured component interfaces, fit, slicer and thermal checks.
 
 J-Link here means JE Horizon's proposed software fabric, distinct from NVIDIA NVLink and SEGGER J-Link.
+
+---
+
+**JE Horizon:** [jehorizon.com](https://jehorizon.com) · [Pool Forge](https://jehorizon.com/poolforge/) · [Hugging Face Models](https://huggingface.co/tjarvis91)
