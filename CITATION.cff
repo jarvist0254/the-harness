@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: Please cite this work and credit Thomas D. Jarvis, JE Horizon LLC (https://jehorizon.com).
+title: The Harness and J-Link
+authors:
+- given-names: Thomas D.
+  family-names: Jarvis
+  affiliation: JE Horizon LLC
+  website: https://jehorizon.com
+url: https://github.com/jarvist0254/the-harness

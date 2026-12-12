@@ -86,3 +86,19 @@ J-Link here means JE Horizon's proposed software fabric, distinct from NVIDIA NV
 ---
 
 **JE Horizon:** [jehorizon.com](https://jehorizon.com) · [Pool Forge](https://jehorizon.com/poolforge/) · [Hugging Face Models](https://huggingface.co/tjarvis91)
+
+## Attribution
+
+> Thomas D. Jarvis, JE Horizon LLC (https://jehorizon.com)
+
+Credit applies to original Harness and J-Link work. The repository also contains upstream components and vendor materials with their own terms.
+
+```bibtex
+@misc{jarvis2026theharness,
+  author = {Jarvis, Thomas D.},
+  title = {{The Harness and J-Link}},
+  organization = {JE Horizon LLC},
+  year = {2026},
+  url = {https://github.com/jarvist0254/the-harness}
+}
+```
