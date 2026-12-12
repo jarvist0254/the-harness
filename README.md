@@ -102,3 +102,7 @@ Credit applies to original Harness and J-Link work. The repository also contains
   url = {https://github.com/jarvist0254/the-harness}
 }
 ```
+
+## J-Link source license
+
+The first-party [package entry point](j_link/__init__.py), [capacity planner](j_link/planner.py), and [transport selector](j_link/transport.py) are licensed under [Apache-2.0](LICENSE-APACHE-2.0) with [NOTICE](NOTICE). Other repository materials retain their applicable terms.
