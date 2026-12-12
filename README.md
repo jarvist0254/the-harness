@@ -2,6 +2,8 @@
 
 Consolidated on 2026-10-04; cross-vendor P2P verdict and plan added 2026-10-05. Owner: Thomas Jarvis.
 
+**Community:** [Join the JE Horizon Discord][je-horizon-discord] for questions, benchmarks, and early access.
+
 This package adapts the recovered chassis project to four external 8 GB GPU cards, with the existing RTX 5070 Ti kept separate as the host/display card. It combines J-Link research, an experimental NVIDIA/AMD residual neural workload, native developer tools, transfer probes, a capacity planner and editable integrated-core CAD. A fixed dequantized F32 Vulkan model fixture now passes CPU-logit parity across NVIDIA/AMD in both device orders, with four corruption controls detected. The original Q8 model remains unqualified. **Cross-vendor direct dedicated-VRAM peer access does not exist as a supported mechanism on consumer GPU hardware, on Windows or on Linux, as of 2026** — see `docs/10_JLINK_CROSS_VENDOR_P2P_VERDICT_AND_PLAN.md`. Intel *same-vendor* multi-Arc peer access is real, but Linux-only, Arc Pro B60/B70-only, and a **~15% throughput optimization rather than a capacity unlock**. Four-card capacity and production fit remain unqualified.
 
 ## Start here
@@ -106,3 +108,7 @@ Credit applies to original Harness and J-Link work. The repository also contains
 ## J-Link source license
 
 The first-party [package entry point](j_link/__init__.py), [capacity planner](j_link/planner.py), and [transport selector](j_link/transport.py) are licensed under [Apache-2.0](LICENSE-APACHE-2.0) with [NOTICE](NOTICE). Other repository materials retain their applicable terms.
+
+Questions or feedback? [Join the JE Horizon Discord][je-horizon-discord].
+
+[je-horizon-discord]: https://discord.gg/PtuHZDv5ju
